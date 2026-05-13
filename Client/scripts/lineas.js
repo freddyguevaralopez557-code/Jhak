@@ -5,7 +5,7 @@ async function obtenerLineas() {
     try {
 
         const response = await fetch(
-            "http://localhost:3000/api/lineas"
+            "http://localhost:3306/api/lineas"
         );
 
         const lineas = await response.json();

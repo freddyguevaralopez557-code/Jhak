@@ -6,7 +6,7 @@ async function cargarLineas() {
 
     try {
 
-        const response = await fetch("http://localhost:3000/api/lineas");
+        const response = await fetch("http://localhost:3306/api/lineas");
 
         const lineas = await response.json();
 
@@ -46,7 +46,7 @@ form.addEventListener("submit", async (e) => {
     try {
 
         const response = await fetch(
-            "http://localhost:3000/api/articulos",
+            "http://localhost:3306/api/articulos",
             {
                 method: "POST",
                 headers: {

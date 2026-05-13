@@ -14,7 +14,7 @@ form.addEventListener("submit", async (e) => {
     try {
 
         const response = await fetch(
-            "http://localhost:3000/api/lineas",
+            "http://localhost:3306/api/lineas",
             {
                 method: "POST",
                 headers: {

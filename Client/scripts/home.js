@@ -5,7 +5,7 @@ async function obtenerArticulos() {
     try {
 
         const response = await fetch(
-            "http://localhost:3000/api/articulos"
+            "http://localhost:3306/api/articulos"
         );
 
         const articulos = await response.json();

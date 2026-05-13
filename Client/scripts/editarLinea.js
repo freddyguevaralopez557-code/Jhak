@@ -9,7 +9,7 @@ async function cargarLinea() {
     try {
 
         const response = await fetch(
-            `http://localhost:3000/api/lineas/${id}`
+            `http://localhost:3306/api/lineas/${id}`
         );
 
         const linea = await response.json();
@@ -42,7 +42,7 @@ form.addEventListener("submit", async (e) => {
     try {
 
         await fetch(
-            `http://localhost:3000/api/lineas/${id}`,
+            `http://localhost:3306/api/lineas/${id}`,
             {
                 method: "PUT",
                 headers: {
