@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Editar Artículo</title>
+
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+
+<body>
+
+    <section class="main-container">
+
+        <h1 class="title">
+            ✏️ Editar Artículo
+        </h1>
+
+        <form id="edit-form" class="form-box">
+
+            <input type="text" id="nombre" required>
+
+            <input type="number" id="precio" required>
+
+            <input type="number" id="stock" required>
+
+            <select id="linea_id" required>
+
+                <option value="">Seleccione línea</option>
+
+            </select>
+
+            <button type="submit">
+                Actualizar Artículo
+            </button>
+
+        </form>
+
+    </section>
+
+    <script src="../scripts/editarArticulo.js"></script>
+
+</body>
+
+</html>
