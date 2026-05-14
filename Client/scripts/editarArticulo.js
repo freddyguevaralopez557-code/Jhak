@@ -9,7 +9,7 @@ const selectLinea = document.getElementById("linea_id");
 async function cargarLineas() {
 
     const response = await fetch(
-        "http://localhost:3306/api/lineas"
+        "http://localhost:3000/api/lineas"
     );
 
     const lineas = await response.json();
@@ -31,7 +31,7 @@ async function cargarLineas() {
 async function cargarArticulo() {
 
     const response = await fetch(
-        `http://localhost:3306/api/articulos/${id}`
+        `http://localhost:3000/api/articulos/${id}`
     );
 
     const articulo = await response.json();
@@ -64,7 +64,7 @@ form.addEventListener("submit", async (e) => {
     };
 
     await fetch(
-        `http://localhost:3306/api/articulos/${id}`,
+        `http://localhost:3000/api/articulos/${id}`,
         {
             method: "PUT",
             headers: {
